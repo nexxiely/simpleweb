@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Colors */
+body {
+  background-color: #fff7fb;
+  color: #444;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #ffd6e8;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #ff6fa5;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 40px;
+  background-color: #ffeef6;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 36px;
+  color: #ff6fa5;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.hero-text button {
+  background-color: #ff8fab;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+.hero-text button:hover {
+  background-color: #ff6fa5;
+}
+
+.hero-image .placeholder {
+  width: 300px;
+  height: 180px;
+  background-color: #ffd6e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+}
+
+/* Info Section */
+.info {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.info h2 {
+  margin-bottom: 30px;
+  color: #ff6fa5;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  width: 120px;
+}
+
+.box {
+  height: 100px;
+  border: 2px solid #ffb3c6;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+
+/* Quote */
+.quote {
+  background-color: #ffe4ef;
+  padding: 50px;
+  text-align: center;
+  font-style: italic;
+}
+
+.quote span {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* CTA */
+.cta {
+  margin: 40px auto;
+  width: 80%;
+  background-color: #ff8fab;
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cta button {
+  background-color: white;
+  color: #ff6fa5;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.cta button:hover {
+  background-color: #ffe4ef;
+}
